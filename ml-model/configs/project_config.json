@@ -1,0 +1,59 @@
+{
+  "project": {
+    "name": "EnLiSA",
+    "full_title": "Ensemble Learning for Paddy Leaf Disease Detection",
+    "random_seed": 42
+  },
+  "dataset": {
+    "name": "Paddy Doctor",
+    "num_classes": 10,
+    "class_names": [
+      "bacterial_leaf_blight",
+      "bacterial_leaf_streak",
+      "bacterial_panicle_blight",
+      "blast",
+      "brown_spot",
+      "dead_heart",
+      "downy_mildew",
+      "hispa",
+      "normal",
+      "tungro"
+    ],
+    "image_size": [224, 224],
+    "channels": 3,
+    "split_ratios": {
+      "train": 0.70,
+      "val": 0.15,
+      "test": 0.15
+    }
+  },
+  "paths": {
+    "raw_data_dir": "ml-model/dataset/raw",
+    "splits_dir": "ml-model/dataset/data_split/splits",
+    "artifacts_dir": "ml-model/artifacts",
+    "results_dir": "ml-model/results"
+  },
+  "training_defaults": {
+    "batch_size": 32,
+    "lisa_mobilenetv2": {
+      "artifact_filename": "lisa_mobilenetv2_best.keras",
+      "input_size": [224, 224],
+      "preprocessing_note": "To be locked against reference implementation in Phase 2"
+    },
+    "efficientnet_b0": {
+      "artifact_filename": "efficientnet_b0_best.keras",
+      "input_size": [224, 224],
+      "preprocessing_note": "Uses tf.keras.applications.efficientnet.preprocess_input"
+    }
+  },
+  "ensemble": {
+    "config_filename": "ensemble_config.json",
+    "default_method": "weighted_average",
+    "weights_calibrated": false
+  },
+  "explainability": {
+    "method": "gradcam",
+    "colormap": "jet",
+    "overlay_alpha": 0.4
+  }
+}

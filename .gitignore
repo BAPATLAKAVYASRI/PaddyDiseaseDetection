@@ -1,0 +1,67 @@
+# ==============================================================================
+# EnLiSA - Ensemble Learning for Paddy Leaf Disease Detection
+# Root .gitignore
+# ==============================================================================
+
+# --- Python / Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# --- Environment Variables & Secrets ---
+.env
+.env.local
+.env.*.local
+kaggle.json
+
+# --- Node / Frontend ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Datasets & Training Logs (Never commit raw datasets) ---
+ml-model/dataset/raw/*
+!ml-model/dataset/raw/.gitkeep
+ml-model/logs/
+ml-model/checkpoints/
+*.zip
+*.tar.gz
+*.tfrecords
+
+# --- Large Binary Model Weights (use Git LFS or external release if >50MB) ---
+# Keep config/metadata JSON files tracked; ignore raw intermediate checkpoints
+ml-model/checkpoints/*.keras
+ml-model/checkpoints/*.h5
+*.onnx
+*.tflite
+
+# --- IDE & OS Files ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
