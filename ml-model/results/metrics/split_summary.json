@@ -1,0 +1,53 @@
+{
+  "random_seed": 42,
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "skipped_missing_files": 0,
+  "unique_image_hashes": 10333,
+  "totals": {
+    "train": 7284,
+    "val": 1563,
+    "test": 1560
+  },
+  "per_class_counts": {
+    "train": {
+      "bacterial_leaf_blight": 335,
+      "bacterial_leaf_streak": 266,
+      "bacterial_panicle_blight": 236,
+      "blast": 1218,
+      "brown_spot": 676,
+      "dead_heart": 1006,
+      "downy_mildew": 434,
+      "hispa": 1115,
+      "normal": 1235,
+      "tungro": 763
+    },
+    "val": {
+      "bacterial_leaf_blight": 72,
+      "bacterial_leaf_streak": 57,
+      "bacterial_panicle_blight": 50,
+      "blast": 260,
+      "brown_spot": 144,
+      "dead_heart": 221,
+      "downy_mildew": 93,
+      "hispa": 240,
+      "normal": 264,
+      "tungro": 162
+    },
+    "test": {
+      "bacterial_leaf_blight": 72,
+      "bacterial_leaf_streak": 57,
+      "bacterial_panicle_blight": 51,
+      "blast": 260,
+      "brown_spot": 145,
+      "dead_heart": 215,
+      "downy_mildew": 93,
+      "hispa": 239,
+      "normal": 265,
+      "tungro": 163
+    }
+  }
+}

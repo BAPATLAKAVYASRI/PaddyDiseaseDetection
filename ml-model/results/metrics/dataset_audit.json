@@ -1,0 +1,163 @@
+{
+  "raw_dir": "C:\\Users\\KavyaSri\\OneDrive\\Desktop\\PaddyDiseaseDetection\\ml-model\\dataset\\raw",
+  "total_csv_rows": 10407,
+  "valid_images": 10407,
+  "missing_files_count": 0,
+  "missing_files_sample": [],
+  "corrupt_files_count": 0,
+  "corrupt_files_sample": [],
+  "unexpected_labels": {},
+  "missing_expected_classes": [],
+  "class_distribution": {
+    "bacterial_leaf_blight": 479,
+    "bacterial_leaf_streak": 380,
+    "bacterial_panicle_blight": 337,
+    "blast": 1738,
+    "brown_spot": 965,
+    "dead_heart": 1442,
+    "downy_mildew": 620,
+    "hispa": 1594,
+    "normal": 1764,
+    "tungro": 1088
+  },
+  "image_modes": {
+    "RGB": 10407
+  },
+  "top_resolutions": {
+    "480x640": 10403,
+    "640x480": 4
+  },
+  "exact_duplicate_groups_count": 72,
+  "exact_duplicate_groups_sample": [
+    {
+      "sha256": "6815f60ff06a892e37f47eb419c531532389d42bb4589bef34d3ecb25ad0b630",
+      "files": [
+        {
+          "path": "train_images/bacterial_leaf_blight/102353.jpg",
+          "label": "bacterial_leaf_blight"
+        },
+        {
+          "path": "train_images/bacterial_leaf_blight/104800.jpg",
+          "label": "bacterial_leaf_blight"
+        }
+      ]
+    },
+    {
+      "sha256": "b677ad7a9906098dff5f5238634d1519a29cdeca8c8d97651aa989c0e325d474",
+      "files": [
+        {
+          "path": "train_images/bacterial_leaf_blight/101173.jpg",
+          "label": "bacterial_leaf_blight"
+        },
+        {
+          "path": "train_images/bacterial_leaf_blight/108353.jpg",
+          "label": "bacterial_leaf_blight"
+        }
+      ]
+    },
+    {
+      "sha256": "efaaaba37441bef3bf65851de3d3d3c3bebdfe6519b24b9474a6f63c61415d59",
+      "files": [
+        {
+          "path": "train_images/bacterial_leaf_blight/100133.jpg",
+          "label": "bacterial_leaf_blight"
+        },
+        {
+          "path": "train_images/bacterial_leaf_blight/103032.jpg",
+          "label": "bacterial_leaf_blight"
+        }
+      ]
+    },
+    {
+      "sha256": "a6ce06c635d291a010f147bb53b54eac618684957167095ba9e3f8a28177c292",
+      "files": [
+        {
+          "path": "train_images/bacterial_leaf_blight/100169.jpg",
+          "label": "bacterial_leaf_blight"
+        },
+        {
+          "path": "train_images/bacterial_leaf_blight/100513.jpg",
+          "label": "bacterial_leaf_blight"
+        }
+      ]
+    },
+    {
+      "sha256": "ac314eb328484d5dc100547b4cf8fa68b35994030aea66321790051b9a8db127",
+      "files": [
+        {
+          "path": "train_images/bacterial_leaf_blight/100635.jpg",
+          "label": "bacterial_leaf_blight"
+        },
+        {
+          "path": "train_images/bacterial_leaf_blight/107812.jpg",
+          "label": "bacterial_leaf_blight"
+        }
+      ]
+    },
+    {
+      "sha256": "438409c82958d43b4cb2624241951ac5157e3d10d74ad1a31a288795c12d6180",
+      "files": [
+        {
+          "path": "train_images/bacterial_leaf_blight/100998.jpg",
+          "label": "bacterial_leaf_blight"
+        },
+        {
+          "path": "train_images/bacterial_leaf_blight/106984.jpg",
+          "label": "bacterial_leaf_blight"
+        }
+      ]
+    },
+    {
+      "sha256": "3395680a96103598798655f0307af062c401d276bad8841137a76c2dc8bc9a12",
+      "files": [
+        {
+          "path": "train_images/bacterial_leaf_blight/102038.jpg",
+          "label": "bacterial_leaf_blight"
+        },
+        {
+          "path": "train_images/bacterial_leaf_blight/108125.jpg",
+          "label": "bacterial_leaf_blight"
+        }
+      ]
+    },
+    {
+      "sha256": "faa1c6b8e8791a0d025c7e9ed3baf577698a78e253cc04e94f1c76e5dc25d996",
+      "files": [
+        {
+          "path": "train_images/bacterial_leaf_blight/103344.jpg",
+          "label": "bacterial_leaf_blight"
+        },
+        {
+          "path": "train_images/bacterial_leaf_blight/105878.jpg",
+          "label": "bacterial_leaf_blight"
+        }
+      ]
+    },
+    {
+      "sha256": "8249edc94755739b9a80eee6fc725350871aec1010729dbe68dda6497b296803",
+      "files": [
+        {
+          "path": "train_images/bacterial_panicle_blight/104320.jpg",
+          "label": "bacterial_panicle_blight"
+        },
+        {
+          "path": "train_images/bacterial_panicle_blight/104803.jpg",
+          "label": "bacterial_panicle_blight"
+        }
+      ]
+    },
+    {
+      "sha256": "e57ac18bf6f562535327625a1a65fad2c391c10950e2aaa9fbf92c028c780e23",
+      "files": [
+        {
+          "path": "train_images/blast/101343.jpg",
+          "label": "blast"
+        },
+        {
+          "path": "train_images/blast/105840.jpg",
+          "label": "blast"
+        }
+      ]
+    }
+  ]
+}
