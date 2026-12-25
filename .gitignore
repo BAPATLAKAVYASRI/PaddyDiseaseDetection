@@ -65,3 +65,12 @@ ml-model/checkpoints/*.h5
 Thumbs.db
 *.swp
 *.swo
+ml-model/artifacts/
+ml-model/dataset/raw/
+.venv/
+__pycache__/
+*.pyc
+*.zip
+*.keras
+.env
+kaggle.json
