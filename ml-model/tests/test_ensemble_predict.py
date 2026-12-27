@@ -53,3 +53,45 @@ def test_invalid_threshold():
         enlisa_predict_with_review(
             probabilities, probabilities, threshold=1.5
         )
+
+
+def test_nan_probabilities():
+    probabilities = np.full((1, 10), 0.1)
+    probabilities[0, 0] = np.nan
+
+    with pytest.raises(ValueError):
+        enlisa_predict_with_review(
+            probabilities, probabilities
+        )
+
+
+def test_infinite_probabilities():
+    probabilities = np.full((1, 10), 0.1)
+    probabilities[0, 0] = np.inf
+
+    with pytest.raises(ValueError):
+        enlisa_predict_with_review(
+            probabilities, probabilities
+        )
+
+
+def test_incorrect_class_count():
+    mobile = np.full((1, 9), 0.1)
+    efficient = np.full((1, 9), 0.1)
+
+    with pytest.raises(ValueError):
+        enlisa_predict_with_review(mobile, efficient)
+
+
+def test_exact_threshold_boundary():
+    mobile = np.full((1, 10), 0.01)
+    efficient = np.full((1, 10), 0.01)
+
+    mobile[0, 0] = 0.80
+    efficient[0, 0] = 0.80
+
+    result = enlisa_predict_with_review(
+        mobile, efficient, threshold=0.80
+    )
+
+    assert result.iloc[0]["decision"] == "AUTO_ACCEPT"
