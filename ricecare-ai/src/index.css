@@ -1,9 +1,0 @@
-@tailwind base; @tailwind components; @tailwind utilities;
-@layer components {
-  .btn { @apply inline-flex items-center justify-center gap-2 rounded-2xl px-6 py-4 font-semibold transition active:scale-95 disabled:opacity-50 focus-visible:outline focus-visible:outline-4 focus-visible:outline-husk; }
-  .primary { @apply bg-paddy text-white hover:brightness-110; }
-  .secondary { @apply bg-leaf text-green-950 dark:bg-moss dark:text-green-100; }
-}
-.scanline { position:absolute; left:0; right:0; height:3px; background:#a7f37a; box-shadow:0 0 18px 6px #7be05088; animation:scan 1.6s ease-in-out infinite alternate; }
-@keyframes scan { from { top:0 } to { top:calc(100% - 3px) } }
-@media (prefers-reduced-motion: reduce) { .scanline { animation:none; top:50% } }

@@ -1,9 +1,0 @@
-export default {
-tag:'Protect Your Rice Crops with Smart Disease Detection.', welcome:"Welcome! Let's check the health of your rice plants.", intro:'Capture or upload a photo of your rice plant to identify possible diseases and learn how to protect your crop.',
-scan:'Scan Your Plant', upload:'Upload Plant Photo', home:'Home', scanNav:'Scan Plant', lang:'Language', theme:'Change theme', choose:'Choose your language',
-frame:'Place the rice leaf inside the frame.', capture:'Capture', switch:'Switch camera', retake:'Retake', scanPlant:'Scan Plant', scanning:'Scanning your plant...', loading:'Starting camera...', retry:'Try again', ready:'Photo ready to scan.', done:'Result is ready.',
-demo:'Demo result. No AI model is connected and your photo was not analysed.', detected:'Detected Disease', confidence:'Confidence', about:'About this disease', symptoms:'Visible symptoms', causes:'Possible causes', prevention:'Prevention', manage:'Recommended management', again:'Scan Another Plant',
-eDenied:'Camera permission was denied. Allow it in your browser settings, or upload a photo.', eNone:'No camera was found. Please upload a photo.', eCamera:'The camera could not start. Close other camera apps and try again.', eFile:'Please choose a valid image file.', eScan:'Scan failed. Please try again.',
-d:{ brown_spot:{ name:'Brown Spot', about:'A fungal disease that damages rice leaves and grains and can reduce yield.',
-symptoms:['Oval brown spots with grey centres','Yellow ring around spots','Dark spots on grains'], causes:['Fungus Bipolaris oryzae','Poor or unbalanced soil nutrients','Infected seed and humid weather'],
-prevention:['Use healthy, treated seed','Apply balanced fertiliser','Remove infected crop residue'], manage:['Avoid water stress in the field','Test soil and correct potassium shortage','Ask your agriculture officer before using fungicide'] } } }
